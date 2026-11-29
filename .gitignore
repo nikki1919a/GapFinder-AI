@@ -1,23 +1,28 @@
+
 # Python
 venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
 
-# Environment secrets
+# Secrets
 .env
 .env.*
 !.env.example
 
-# VS Code history
-.history/
+# Local database and generated data
+*.db
+*.sqlite
+*.sqlite3
+storage/
+chroma_db/
+chromadb/
 
 # Frontend
-node_modules/
-dist/
-build/
+frontend/node_modules/
+frontend/dist/
 
-# Database
-storage/*.db
-
-# Other
+# Editor and system files
+.history/
 .DS_Store
+Thumbs.db

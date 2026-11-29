@@ -9,7 +9,7 @@ import RevisionPlan from './pages/RevisionPlan'
 import Progress from './pages/Progress'
 import AITutor from './pages/AITutor'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
 function App() {
   const [email, setEmail] = useState('student@demo.com')

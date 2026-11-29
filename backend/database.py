@@ -1,6 +1,12 @@
 
+from pathlib import Path
+
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
+
+# Ensure storage directory exists on Render and locally
+STORAGE_DIR = Path("storage")
+STORAGE_DIR.mkdir(parents=True, exist_ok=True)
 
 # SQLite database location
 DATABASE_URL = "sqlite:///./storage/study_app.db"

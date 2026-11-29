@@ -1,8 +1,14 @@
+from pathlib import Path
 
 import chromadb
 from chromadb.utils.embedding_functions import DefaultEmbeddingFunction
 
-client = chromadb.PersistentClient(path="storage/chroma_db")
+# Ensure ChromaDB directory exists
+CHROMA_DIR = Path("storage/chroma_db")
+CHROMA_DIR.mkdir(parents=True, exist_ok=True)
+
+client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+
 
 embedding_function = DefaultEmbeddingFunction()
 
