@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+pymupdf
+chromadb
+google-genai
+python-dotenv
+passlib[bcrypt]
+bcrypt

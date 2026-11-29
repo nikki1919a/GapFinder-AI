@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# VS Code history
+.history/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Database
+storage/*.db
+
+# Other
+.DS_Store
